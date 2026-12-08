@@ -1,0 +1,13 @@
+[project]
+name = "minigpt-infer"
+version = "0.1.0"
+description = "Lightweight native PyTorch GPT inference engine with KV Cache, BF16, and FlashAttention (SDPA)."
+readme = "README.md"
+authors = [
+    { name = "sbczqq", email = "bingchenshi286@gmail.com" }
+]
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "torch>=2.15.0",
+    "matplotlib>=3.9.0",
+]
